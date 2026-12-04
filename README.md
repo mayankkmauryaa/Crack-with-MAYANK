@@ -659,6 +659,7 @@
 | [3612-process-string-with-special-operations-i](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/3612-process-string-with-special-operations-i) |
 | [3713-longest-balanced-substring-i](https://github.com/mayankkmauryaa/Crack-with-Me/tree/master/3713-longest-balanced-substring-i) |
 | [3838-weighted-word-mapping](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/3838-weighted-word-mapping) |
+| [3884-first-matching-character-from-both-ends](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/3884-first-matching-character-from-both-ends) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Bit Manipulation
 |  |
@@ -774,6 +775,7 @@
 | [2497-maximum-matching-of-players-with-trainers](https://github.com/mayankkmauryaa/Crack-with-Me/tree/master/2497-maximum-matching-of-players-with-trainers) |
 | [2540-minimum-common-value](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2540-minimum-common-value) |
 | [3643-flip-square-submatrix-vertically](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/3643-flip-square-submatrix-vertically) |
+| [3884-first-matching-character-from-both-ends](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
