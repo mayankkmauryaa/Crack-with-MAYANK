@@ -271,6 +271,7 @@
 | [2195-append-k-integers-with-minimal-sum](https://github.com/mayankkmauryaa/Crack-with-Me/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2197-replace-non-coprime-numbers-in-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2256-minimum-average-difference](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2256-minimum-average-difference) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/mayankkmauryaa/Crack-with-Me/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -1102,6 +1103,7 @@
 | [1732-find-the-highest-altitude](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/1732-find-the-highest-altitude) |
 | [1872-stone-game-viii](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/1872-stone-game-viii) |
 | [1991-find-the-middle-index-in-array](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/1991-find-the-middle-index-in-array) |
+| [2256-minimum-average-difference](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2256-minimum-average-difference) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/mayankkmauryaa/Crack-with-Me/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2906-construct-product-matrix](https://github.com/mayankkmauryaa/Crack-with-MAYANK/tree/master/2906-construct-product-matrix) |
